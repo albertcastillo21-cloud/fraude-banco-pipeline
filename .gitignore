@@ -1,0 +1,18 @@
+# 1. Ignorar archivos compilados de Python (Carpetas __pycache__)
+__pycache__/
+*.pyc
+
+# 2. Ignorar datos y resultados (CSVs)
+*.csv
+*.xlsx
+*.json
+
+# 3. Ignorar la carpeta de resultados de Spark
+reporte_fraude_spark/
+
+# 4. Ignorar logs de Airflow y plugins vacíos
+logs/
+plugins/
+
+# 5. Ignorar archivos de sistema
+.DS_Store
